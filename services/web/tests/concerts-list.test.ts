@@ -8,7 +8,9 @@ import { loadConcertsFromFile } from "../src/utils/concerts.ts";
 const FIXTURE_PATH = "../../tests/fixtures/duplicate-concerts.json";
 
 test("loadConcertsFromFile dedupes and sorts concerts", async () => {
-  const concerts = await loadConcertsFromFile(FIXTURE_PATH);
+  const concerts = await loadConcertsFromFile(FIXTURE_PATH, {
+    includePast: true,
+  });
 
   assert.equal(concerts.length, 2, "duplicates should be removed");
   assert.equal(
