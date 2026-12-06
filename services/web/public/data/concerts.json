@@ -1,5 +1,15 @@
 [
   {
+    "title": "MUSICエンジン 10th Anniversary\nUNDERTALE GRAND CONCERT at KOKUGIKAN",
+    "date": "2027-04-23T15:00:00.000Z",
+    "ticketUrl": "https://undertale10thconcert.com/",
+    "sourceUrl": "https://www.2083.jp/concert/20270424undertale.html",
+    "prefectures": [
+      "東京"
+    ],
+    "imageUrl": "https://www.2083.jp/concert/img/20270424undertale_img.jpg"
+  },
+  {
     "title": "リリア・ゲームミュージック・セレクション vol.3 伊藤賢治 with 成田勤",
     "date": "2027-03-12T15:00:00.000Z",
     "ticketUrl": "https://www.lilia.or.jp/event/3716",
@@ -8,6 +18,36 @@
       "埼玉"
     ],
     "imageUrl": "https://www.2083.jp/concert/img/20270313lilia_img.jpg"
+  },
+  {
+    "title": "Castlevania 40th Anniversary An Orchestral Concert",
+    "date": "2027-03-12T15:00:00.000Z",
+    "ticketUrl": "https://www.castlevanialive.com/japan",
+    "sourceUrl": "https://www.2083.jp/concert/20270313castlevania.html",
+    "prefectures": [
+      "東京"
+    ],
+    "imageUrl": "https://www.2083.jp/concert/img/20270313castlevania_img.jpg"
+  },
+  {
+    "title": "NJBP Live! #20 “オーケストラ・インベージョン Part II”",
+    "date": "2027-02-20T15:00:00.000Z",
+    "ticketUrl": "https://njbp.org/concert/live20/",
+    "sourceUrl": "https://www.2083.jp/concert/20270221njbp_taito.html",
+    "prefectures": [
+      "神奈川"
+    ],
+    "imageUrl": "https://www.2083.jp/concert/img/20270221njbp_taito_img.jpg"
+  },
+  {
+    "title": "エストポリス伝記 I＆II Symphonic Orchestra Concert",
+    "date": "2027-02-12T15:00:00.000Z",
+    "ticketUrl": "https://www.estpolissymphony.com/",
+    "sourceUrl": "https://www.2083.jp/concert/20270213estpolis.html",
+    "prefectures": [
+      "東京"
+    ],
+    "imageUrl": "https://www.2083.jp/concert/img/20270213estpolis_img.jpg"
   },
   {
     "title": "クロノ・トリガー Orchestra Concert 時を超える旋律",
@@ -52,6 +92,16 @@
       "神奈川"
     ],
     "imageUrl": "https://www.2083.jp/concert/img/20270123zelda_img.jpg"
+  },
+  {
+    "title": "Falcom jdk BAND LIVE 2027 TOKYO",
+    "date": "2027-01-16T15:00:00.000Z",
+    "ticketUrl": "https://www.falcom.co.jp/jdk/2027/",
+    "sourceUrl": "https://www.2083.jp/concert/20270117falcomjdk.html",
+    "prefectures": [
+      "東京"
+    ],
+    "imageUrl": "https://www.2083.jp/concert/img/20270117falcomjdk_img.jpg"
   },
   {
     "title": "ドールズフロントライン2：エクシリウム 2周年記念コンサート\n「人形たちのホワイト・ノクターン」",
@@ -119,12 +169,10 @@
   },
   {
     "title": "光吉猛修ライブツアー2026「Rolling Start」Present by SEGA SOUND STREET",
-    "date": "2026-11-14T15:00:00.000Z",
+    "date": "2026-12-11T15:00:00.000Z",
     "ticketUrl": "https://eplus.jp/sf/word/0000129209",
     "sourceUrl": "https://www.2083.jp/concert/20261115mitsuyoshi.html",
     "prefectures": [
-      "愛知",
-      "京都",
       "東京"
     ],
     "imageUrl": "https://www.2083.jp/concert/img/20261115mitsuyoshi_img.jpg"
