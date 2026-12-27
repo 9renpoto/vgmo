@@ -51,6 +51,16 @@
     "imageUrl": "https://www.2083.jp/concert/img/20270313castlevania_img.jpg"
   },
   {
+    "title": "菊田裕樹の音楽",
+    "date": "2027-03-04T15:00:00.000Z",
+    "ticketUrl": "https://livepocket.jp/e/6wr9-",
+    "sourceUrl": "https://www.2083.jp/concert/20270305kikuta.html",
+    "prefectures": [
+      "東京"
+    ],
+    "imageUrl": "https://www.2083.jp/concert/img/20270305kikuta_img.jpg"
+  },
+  {
     "title": "NJBP Live! #20 “オーケストラ・インベージョン Part II”",
     "date": "2027-02-20T15:00:00.000Z",
     "ticketUrl": "https://njbp.org/concert/live20/",
