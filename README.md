@@ -2,6 +2,7 @@
 
 [![Coverage](https://9renpoto.github.io/vgmo/coverage.svg)](https://github.com/9renpoto/vgmo/actions/workflows/node.js.yml)
 
+The Japanese reading of vgmo is **ブイジーエムオー**.
 Monorepo managed with npm workspaces containing:
 - `packages/ui`: Preact UI component library with Storybook and tests
 - `services/web`: Astro website using the UI package
